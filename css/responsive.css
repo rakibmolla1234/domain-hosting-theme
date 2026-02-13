@@ -1,0 +1,773 @@
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+   /*=======top-header-area responsive Start========*/
+   .custom-container {
+      width: 97%;
+   }
+   /*=======top-header-area responsive End========*/
+ }
+
+@media only screen and (max-width: 991px) {
+   /*===========common css start=============*/
+   .heading h2 {
+      font-size: 30px;
+      margin-bottom: 10px;
+   }
+
+   .heading p {
+      font-size: 15px;
+      padding: 0 0;
+   }
+
+   .paddingTopBottom {
+      padding: 20px 0;
+   }
+
+   .custom-container {
+      width: 96%;
+      margin: 0 auto;
+   }
+
+   .scrollTop {
+      width: 44px;
+      height: 44px;
+      padding: 9px 14px;
+      bottom: 104px;
+      right: 19px;
+   }
+
+   ::placeholder {
+      font-size: 14px;
+   }
+
+   /* feature-card-area responsive Start */
+   #feature-section .service-area {
+      flex-direction: column;
+   }
+
+   #feature-section .thumbnail-area {
+      margin-bottom: 20px;
+   }
+
+   #feature-section .content {
+      text-align: center;
+   }
+
+   /* feature-card-area responsive End */
+
+   /*==============common css end====================*/
+
+   /*=======top-header-area responsive Start========*/
+  #header-section .top-header-area .contact-area p:nth-child(1) {
+     display: none;
+  }
+  #header-section .top-header-area .col-lg-8 {
+     text-align: center;
+  }
+
+  #header-section .top-header-area .col-lg-4 {
+     display: none;
+  }
+
+  #header-section .top-header-area .col-lg-4 {
+     display: none;
+  }
+
+  #header-section .col-lg-2 {
+	display: flex;
+	align-items: center;
+	justify-content: start;
+}
+
+  #header-section .resposive-icon {
+     display: block;
+     display: flex;
+     align-items: center;
+     justify-content: end;
+     padding: 0 10px;
+  }
+
+   #header-section .resposive-icon p i {
+      font-size: 28px;
+      color: var(--darkColor);
+      cursor: pointer;
+      position: relative;
+      z-index: 999;
+   }
+
+  #header-section {
+     position: relative;
+  }
+
+  #header-section .bottom-header-area {
+	   padding: 15px 0;
+   }
+
+   .logo-area img {
+	   width: 140px;
+   }
+
+  #header-section .responsive-logo {
+   width: 100%;
+   position: absolute;
+   top: 0;
+   left: 0;
+   background: var(--secondaryWhiteColor);
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 10px;
+  }
+
+  #header-section .responsive-logo .close-navbar i {
+	font-size: 18px;
+	color: var(--darkColor);
+   transition: 0.5s;
+}
+
+
+  #header-section .responsive-logo img {
+    width: 160px;
+  }
+
+  #header-section .navigation-menu {
+     width: 100%;
+     height: 600px;
+     overflow-y: scroll;
+     display: block;
+     background: var(--darkColor);
+     padding: 170px 0 130px;
+     position: absolute;
+     top: 0;
+     left: -100%;
+     transition: 0.5s;
+  }
+  #header-section .navigation-menu .nav{
+      padding: 0 30px;
+  }
+
+  #header-section .navigation-menu.active {
+     left: 0;
+     z-index: 9999;
+     transition: 0.5s;
+  }
+  
+
+  #header-section .navigation-menu ul{
+     flex-direction: column;
+     justify-content: center;
+  }
+  
+
+  #header-section .navigation-menu li a{
+     display: flex;
+     justify-content: space-between;
+     color: var(--whiteColor);
+     padding: 8px 8px;
+  }
+
+  #header-section .navigation-menu ul li a::before{
+     display: none;
+  }
+
+     
+  #header-section .navigation-menu ul ul{
+     opacity:1;
+     visibility: visible;
+     width: 100%;
+     padding: 0 !important;
+     position: relative;
+     top: 0px;
+     left: 0px;
+     background-color: transparent !important;
+     transform: translateY(0px);
+  }
+
+  #header-section .dropdown i{
+      display: inline-block;
+      transition: 0.5s;
+   }
+
+
+  #header-section .navigation-menu ul ul a{
+     display: block;
+     padding: 8px 20px;
+     color: var(--primaryColor);
+  }
+  
+  #header-section .navigation-menu ul ul a:hover{
+     margin-left: 8px;
+     color: var(--whiteColor);
+  }
+  
+  .sub-menu {
+     max-height: 0;
+     overflow: hidden;
+     opacity: 0 !important;
+     padding: 0;
+     margin: 0;
+     transition: 0.8s;
+  }
+  .sub-menu.show {
+     padding: 10px 20px;
+     opacity: 1 !important;
+     max-height: 450px;
+  }
+
+  .rotate {
+   transform: rotate(90deg);
+  }
+
+  #header-section .responsive-social-icons{
+      display: block;
+   }
+
+  #header-section .responsive-social-icons ul{
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     position: relative;
+     top: 70px;
+  }
+
+
+  #header-section .bottom-header-area .client-area{
+     display: none;
+  }
+ 
+  /*=======hero-area responsive start========*/
+  .page-slug-home #hero-section.paddingTopBottom {
+      padding-top: 30px;
+      padding-bottom: 30px;
+   }
+  .page-slug-home #hero-section .order1 {
+      order: 1;
+      margin-bottom: 10px;
+      text-align: center;
+   }
+
+   .page-slug-home #hero-section .order2 {
+      order: 2;
+   }
+
+   .page-slug-home #hero-section .hero-content h2 {
+      font-size: 24px;
+      margin-top: 20px;
+   }
+
+   .page-slug-home #hero-section .hero-content p {
+      font-size: 16px;
+      margin-bottom: 30px;
+   }
+
+   .page-slug-home #hero-section .hero-content a {
+      font-size: 16px;
+   }
+
+   .page-slug-home #hero-section .hero-content h3 {
+      margin-top: 40px;
+   }
+
+   .page-slug-home #hero-section .hero-content .col-md-4 {
+	   padding: 0 15px;
+   }
+
+   .page-slug-home #hero-section .service-box {
+      margin-bottom: 15px;
+   }
+
+   .page-slug-home #hero-section .circle-background {
+      display: none;
+   }
+
+   .page-slug-home #hero-section .cases {
+     display: none;
+   }
+
+   #footer .subscribe img {
+      width: 212px;
+   }
+  /*=======hero-area responsive start========*/
+
+  /*=======domain-search-area responsive start========*/
+  .page-slug-home #domain-search-section .domain-content {
+      width: 100%;
+   }
+
+   .page-slug-home #domain-search-section .domain-content h3 {
+      font-size: 21px;
+   }
+
+   .page-slug-home #domain-search-section .form-control::placeholder {
+      font-size: 14px;
+   }
+
+   .input-area input {
+	   padding: 21px 17px;
+   }
+
+   .input-area button {
+      top: 9px;
+      right: 9px;
+      padding: 12px 20px;
+      font-size: 17px;
+   }
+   .page-slug-home #domain-search-section .owl-dots {
+      display: none;
+   }
+  /*====domain-search-area responsive end=====*/
+
+  /*====hosting-card-area responsive Start=====*/
+  .page-slug-home #hosting-plans {
+      background: var(--whiteColor);
+      padding: 50px 0 10px;
+   }
+
+   #hosting-plans .tab-buttons {
+	   margin-bottom: 26px;
+   }
+
+   .page-slug-home #hosting-plans .tab-btn {
+      padding: 11px 15px;
+      font-size: 16px;
+      margin-bottom: 5px;
+   }
+
+   .page-slug-home #hosting-plans .row {
+      flex-direction: column;
+      justify-content: center;
+      margin-top: 20px;
+   }
+
+   .page-slug-home #hosting-plans .row .col-xl-4 {
+      width: 100%;
+   }
+
+   #hosting-plans .card {
+      margin-top: 0px;
+   }
+
+   .page-slug-home  #hosting-plans .card h4 {
+      font-size: 23px;
+   }
+   
+  /*====hosting-card-area responsive End=====*/
+
+  /*====testimonials responsive Start========*/
+  .page-slug-home #testimonial-section .testimonial-carousel .item {
+	   margin: 30px 35px;
+   }
+
+   .page-slug-home #testimonial-section .owl-theme .owl-nav {
+      display: none;
+   }
+
+   .page-slug-home #testimonial-section .owl-dots {
+      margin-top: 30px;
+   }
+
+   .page-slug-home #testimonial-section .the-content p {
+      padding: 0 15px;
+   }
+  /*======testimonials responsive End========*/
+
+  /*============faq responsive Start=========*/
+  #faq-section .faq-area {
+	   margin: 10px 0;
+   }
+
+   #faq-section .col-lg-7 {
+      order: 2;
+   }
+
+   #faq-section .col-lg-5 {
+      order: 1;
+      margin-bottom: 30px;
+      text-align: center;
+   }
+
+   #faq-section .faq-items {
+      margin-bottom: 15px;
+   }
+
+   #faq-section .faq-details h2 {
+      font-size: 23px;
+   }
+
+   #faq-section .faq-items h5 {
+      font-size: 16px;
+   }
+   /*======faq responsive End=================*/
+
+   /* domain registration page responsive */
+
+   /*===========hero responsive start===========*/
+   .page-slug-domain-registration #hero-section .hero-content {
+      width: 96%;
+   }
+
+   .page-slug-domain-registration #hero-section .title-subtitle h2 {
+      font-size: 30px;
+   }
+
+   .page-slug-domain-registration #hero-section .title-subtitle p {
+      font-size: 15px;
+   }
+   /*===========hero responsive end===========*/
+
+   /*======domain tips responsive start=======*/
+   .page-slug-domain-registration .tips {
+      margin-top: 30px;
+   }
+   /*======domain tips responsive end=========*/
+
+   /*===basic hosting page hero section start==*/
+   .page-slug-basic-hosting #hosting-plans,
+   .page-slug-premium-hosting #hosting-plans
+   .page-slug-reseller-hosting #hosting-plans {
+      margin-top: -130px;
+      padding: 0px 0 20px;
+   }
+   
+   #hosting-hero-section h2 {
+      font-size: 34px;
+   }
+
+   #hosting-hero-section .heading {
+      margin-bottom: 15px;
+   }
+
+   /*===basic hosting page hero section end====*/
+   
+   
+   /*==basic hosting cloudlinux section start====*/
+      #cloudlinux.paddingTopBottom {
+         padding: 0 0 20px;
+      }
+
+      #cloudlinux .col-md-3 {
+         margin-top: 20px;
+      }
+   /*==basic hosting cloudlinux section end====*/
+
+
+   /*==basic hosting why choose plan section start==*/
+   #why-choose-plan .image-area img {
+      margin: 25px 0;
+   }
+   /*=== basic hosting why choose plan section end====*/
+
+   /*========= VPs Page hero section Start============*/
+   #vps-email-hero-section {
+      background: linear-gradient(to top, var(--primaryColor) 55%, var(--secondaryWhiteColor) 55%);
+   }
+
+   #vps-email-hero-section .row .hero-content{
+      text-align: center;
+   }
+
+   #vps-email-hero-section .row .image-area img{
+      width: 250px;
+   }
+
+   #vps-email-hero-section .row h4 {
+      font-size: 16px;
+   }
+
+   #vps-email-hero-section .row h2 {
+      font-size: 25px;
+      height: 42px;
+   }
+
+   #vps-email-hero-section .row p {
+      font-size: 16px;
+   }
+
+   #vps-email-hero-section .row a {
+      font-size: 16px;
+      padding: 10px 17px;
+   }
+
+   /*========= VPs Page hero section End=========*/
+
+   /*========= VPs Page Plan section start=======*/
+   .page-slug-vps-server #hosting-plans {
+      padding: 50px 0 32px;
+   }
+
+   /*========= VPs Page Plan section End=======*/
+
+   /*========= affi Page work step Start=======*/
+   .page-slug-affiliate #works-system .col-md-6 .step-box {
+      margin-bottom: 30px;
+   }
+   /*========= affi Page work step End========*/
+
+   /*======== affi Page comissionp Start======*/
+   .page-slug-affiliate #commission .commi-area {
+	   margin-left: 0;
+   }
+
+   .page-slug-affiliate #commission .commi-area p {
+	   font-size: 15px;
+   }
+
+   .page-slug-affiliate #commission .wp-block-button__link.wp-element-button {
+      font-size: 16px;
+   }
+
+   .page-slug-affiliate #commission .commi-img {
+      margin-top: 30px;
+   }
+   /*======== affi Page comission end =========*/
+
+   /*======== Contact Page comissionp Start ====*/
+   .page-slug-contact-us #contact-section .contact-form {
+      width: 100% !important;
+   }
+   /*======== Contact Page comissionp End ======*/
+
+  /*=======footer-area responsive start========*/
+  #footer .top-footer-content {
+     padding: 20px;
+  }
+
+  #footer .logo-area {
+     padding-bottom: 5px;
+  }
+
+  #footer .headings {
+     padding-bottom: 0px;
+  }
+
+  #footer .copyright-area {
+     flex-direction: column;
+  }
+
+  #footer .copyright-text{
+     text-align: center;
+  }
+
+  #footer .privacy-policy{
+     display: none;
+  }
+
+  /*=======footer-area responsive End========*/
+
+}
+
+@media only screen and (max-width: 529px) {
+   /* domain Pricing section responsive */
+   .page-slug-domain-registration th {
+      padding: 25px 1px;
+      font-size: 12px;
+   }
+
+   .page-slug-domain-registration tr td {
+      font-size: 10px;
+      padding: 20px 3px;
+   }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px){
+   .page-slug-home #hero-section .order1 {
+      order: 2;
+      margin-bottom: 10px;
+      text-align: center;
+   }
+   .page-slug-home #hero-section .order2 {
+      order: 1;
+   }
+
+   .page-slug-home #hero-section .hero-content h2 {
+      font-size: 28px;
+   }
+
+   .page-slug-home #hero-section .service-box {
+	   padding: 5px 20px;
+   }
+
+   .page-slug-home #hero-section .hero-content .col-md-4 {
+	   padding: 0 4px;
+   }
+
+   .page-slug-home #hero-section .service-box {
+      padding: 5px 4px;
+   }
+
+}
+
+@media only screen and (min-width: 782px) and (max-width: 991px){
+   .page-slug-home #hosting-plans .row {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: end;
+   }
+
+   .page-slug-home #hosting-plans .row .col-xl-4 {
+      width: 50%;
+   }
+
+   .page-slug-domain-registration #hero-section .title-subtitle h2 {
+      font-size: 35px;
+   }
+   .page-slug-domain-registration #hero-section .title-subtitle p {
+      font-size: 18px;
+   }
+
+   #vps-email-hero-section .row .image-area img{
+      width: 350px;
+      margin-top: 50px;
+   }
+
+}
+
+@media only screen and (min-width: 481px) and (max-width: 991px) {
+  #header-section .top-header-area .contact-area p:nth-child(1) {
+     display: inline-block;
+  }
+
+  #vps-email-hero-section {
+   background: linear-gradient(to top, var(--primaryColor) 60%, var(--secondaryWhiteColor) 55%);
+   }
+
+   #vps-email-hero-section .row .image-area img{
+      width: 300px;
+   }
+
+   #vps-email-hero-section .row h4 {
+      font-size: 19px;
+   }
+
+   #vps-email-hero-section .row h2 {
+      font-size: 30px;
+      height: 50px;
+   }
+
+   #vps-email-hero-section .row p {
+      font-size: 16px;
+   }
+
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+   /*============== common css start =============*/
+   .custom-container {
+      width: 950px;
+      margin: auto;
+      position: relative;
+   }
+
+   .heading p {
+      padding: 0 200px;
+   }
+
+   #feature-section .thumbnail-area img {
+      width: 80px;
+      height: 80px;
+      padding: 6px 6px;
+   }
+/*============= common css End ===============*/
+
+   .navigation-menu ul a {
+      padding: 32px 7px;
+      font-size: 14px;
+   }
+
+   #header-section .navigation-menu ul ul {
+      top: 86px;
+   }
+   
+   #header-section .client-area p a {
+      font-size: 14px;
+      padding: 10px 22px;
+   }
+   
+   .page-slug-home #hero-section .wp-block-column h2 {
+      font-size: 36px;
+   }
+
+   .page-slug-home #hero-section .service-img .wp-block-column {
+      padding: 5px 18px;
+   }
+
+   .page-slug-home #hero-section .circle-background {
+      transform: translate(0%, -50%);
+      width: 350px;
+      height: 350px;
+   }
+
+   .page-slug-home #hero-section .cases {
+      position: absolute;
+      bottom: 29%;
+      transform: translate(0%, 0);
+   }
+
+   .page-slug-home #hosting-plans,
+   .page-slug-vps-server #hosting-plans {
+      padding: 50px 0 5px;
+   }
+
+   .page-slug-home #hosting-plans .card {
+      margin-top: 0px;
+   }
+
+   .page-slug-home #hosting-plans .card h4 {
+      font-size: 19px;
+   }
+
+   .page-slug-home #hosting-plans .card h5 {
+      font-size: 16px;
+   }
+
+   .page-slug-home #hosting-plans .row .col-xl-4 {
+      padding: 0;
+   }
+
+   .page-slug-home #hosting-plans .card ul {
+      padding: 0 12px;
+   }
+
+
+   .page-slug-home #why-chosse-us .col-lg-5 {
+      display: flex;
+      align-items: center;
+   }
+
+   #faq-section .faq-items {
+      margin-bottom: 18px;
+   }
+
+   #faq-section .faq-items h5 {
+      font-size: 17px;
+   }
+
+   .domain-area .domain-price p:nth-child(2) {
+      padding: 5px 5px;
+   }
+
+   #cloudlinux .col-md-3 {
+      margin-top: 20px;
+   }
+
+   #vps-email-hero-section .row h2 {
+      font-size: 32px;
+   }
+
+   #vps-email-hero-section .row a {
+      padding: 10px 20px;
+      font-size: 17px;
+   }
+
+   #vps-email-hero-section .row img {
+      width: 320px;
+   }
+
+   .page-slug-vps-server #hosting-plans .col-md-6 {
+      margin-bottom: 20px;
+   }
+
+    .page-slug-affiliate #works-system .col-md-6 .step-box {
+      margin-bottom: 30px;
+   }
+}

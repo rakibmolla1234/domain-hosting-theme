@@ -1,0 +1,478 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TechnologyTheme\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-29 09:48+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.2.12\n"
+"X-Domain: technologytheme"
+
+#: inc/customize.php:1257
+msgctxt "404 পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "404 page Content Customize"
+msgstr ""
+
+#. Description of the theme
+msgctxt ""
+"একটি আধুনিক এবং রেসপন্সিভ ওয়ার্ডপ্রেস থিম, যা কাস্টম পোস্ট টাইপ, নমনীয় "
+"লেআউট এবং নিখুঁত ব্যবহারকারীর অভিজ্ঞতা প্রদর্শন করতে ডিজাইন করা হয়েছে। এই "
+"থিমটি ব্যবসায়িক ওয়েবসাইটের জন্য ব্যবহৃত হয়। এই থিমটি খুব ভালো। এই থিমটি "
+"ত্রুটিমুক্ত। এই থিমটি কোড দ্বারা তৈরি। আপনার ওয়েবসাইটে এই থিমটি জনপ্রিয়।"
+msgid ""
+"A modern and responsive WordPress theme designed for showcasing features "
+"like custom post types, flexible layouts, and seamless user experience. This "
+"theme used by business website.This Theme is very good. This theme is error "
+"free. this theme is made by code. this theme to your website is very popular."
+msgstr ""
+
+#. Author of the theme
+msgctxt "আব্দুর রাকিব"
+msgid "Abdur Rakib"
+msgstr ""
+
+#. Name of the template
+#: page-affiliate.php:2
+msgctxt "আফিলিয়েট"
+msgid "Affiliate"
+msgstr ""
+
+#: inc/customize.php:1082
+msgctxt "অ্যাফিলিয়েট পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Affiliate Page Customize"
+msgstr ""
+
+#: inc/widgets.php:69
+msgctxt "বেসিক ও রিসেলার হোস্টিং ক্লাউডলিনাক্স সেকশন রো-১"
+msgid "Basic & Reseller Hosting Cloudlinux Section Row-1"
+msgstr ""
+
+#: inc/widgets.php:74
+msgctxt "বেসিক ও রিসেলার হোস্টিং ক্লাউডলিনাক্স সেকশন রো-2"
+msgid "Basic & Reseller Hosting Cloudlinux Section Row-2"
+msgstr ""
+
+#. Name of the template
+#: page-basic-hosting.php:2 page-reseller-hosting.php:7
+msgctxt "বেসিক হোস্টিং"
+msgid "Basic Hosting"
+msgstr ""
+
+#: inc/widgets.php:79
+msgctxt "বেসিক হোস্টিং ক্লাউডলিনাক্স সেকশন রো-৩"
+msgid "Basic Hosting Cloudlinux Section Row-3"
+msgstr ""
+
+#: inc/widgets.php:84
+msgctxt "বেসিক হোস্টিং ক্লাউডলিনাক্স সেকশন রো-ন৪"
+msgid "Basic Hosting Cloudlinux Section Row-4"
+msgstr ""
+
+#: inc/widgets.php:89
+msgctxt "বেসিক হোস্টিং ক্লাউডলিনাক্স সেকশন রো-৫"
+msgid "Basic Hosting Cloudlinux Section Row-5"
+msgstr ""
+
+#: inc/customize.php:548
+msgctxt "বেসিক হোস্টিং পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Basic Hosting page Customize"
+msgstr ""
+
+#: inc/widgets.php:161
+msgctxt "বেসিক হোস্টিং পৃষ্ঠা কেন বেছে নেবেন সেকশন সেন্টার ইমেজ"
+msgid "Basic hosting page Why Choose section Center image"
+msgstr ""
+
+#: inc/widgets.php:137
+msgctxt "বেসিক হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-১"
+msgid "Basic hosting page Why Choose section Content-1"
+msgstr ""
+
+#: inc/widgets.php:143
+msgctxt "বেসিক হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-2"
+msgid "Basic hosting page Why Choose section Content-2"
+msgstr ""
+
+#: inc/widgets.php:149
+msgctxt "বেসিক হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-3"
+msgid "Basic hosting page Why Choose section Content-3"
+msgstr ""
+
+#: inc/widgets.php:155
+msgctxt "বেসিক হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-4"
+msgid "Basic hosting page Why Choose section Content-4"
+msgstr ""
+
+#: inc/customize.php:735
+msgctxt ""
+"বেসিক, প্রিমিয়াম, রিসেলার হোস্টিং ফিচার শিরোনাম সাবটাইটেল কাস্টমাইজ করুন"
+msgid "Basic, Premium, Reseller Hosting feature title subtitle Customize"
+msgstr ""
+
+#: inc/widgets.php:273
+msgctxt "বেসিক, প্রিমিয়াম, রিসেলার হোস্টিং ফিচার শর্টকোড"
+msgid "Basic, Premium, Reseller Hosting Features Shortcode"
+msgstr ""
+
+#: inc/customize.php:1208
+msgctxt "যোগাযোগ পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Contact Page Customize"
+msgstr ""
+
+#: inc/customize.php:1239
+msgctxt "কপিরাইট টেক্সট কাস্টমাইজ করুন"
+msgid "Copyright Text Customize"
+msgstr ""
+
+#: inc/widgets.php:279
+msgctxt "অ্যাফিলিয়েট কমিশন সেকশন কন্টেন্ট কাস্টমাইজ করুন"
+msgid "Customize Affiliate Commission Section Content"
+msgstr ""
+
+#: inc/widgets.php:283
+msgctxt "অ্যাফিলিয়েট কমিশন সেকশন ইমেজ কাস্টমাইজ করুন"
+msgid "Customize Affiliate Commission section Image"
+msgstr ""
+
+#: inc/widgets.php:15
+msgctxt "টপ ফুটার রো-১ কাস্টমাইজ করুন"
+msgid "Customize Top Footer Row-1"
+msgstr ""
+
+#: inc/widgets.php:23
+msgctxt "টপ ফুটার রো-2 কাস্টমাইজ করুন"
+msgid "Customize Top Footer Row-2"
+msgstr ""
+
+#: inc/widgets.php:31
+msgctxt "টপ ফুটার রো-3 কাস্টমাইজ করুন"
+msgid "Customize Top Footer Row-3"
+msgstr ""
+
+#: inc/widgets.php:39
+msgctxt "টপ ফুটার রো-4 কাস্টমাইজ করুন"
+msgid "Customize Top Footer Row-4"
+msgstr ""
+
+#. Name of the template
+#: page-domain-registration.php:2
+msgctxt "ডোমেন রেজিস্ট্রেশন"
+msgid "Domain Registration"
+msgstr ""
+
+#: inc/customize.php:423
+msgctxt "ডোমেন রেজিস্ট্রেশন পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Domain Registration Page Customize"
+msgstr ""
+
+#. Name of the template
+#: page-email-hosting.php:2
+msgctxt "ইমেইল হোস্টিং"
+msgid "Email Hosting"
+msgstr ""
+
+#: inc/customize.php:923
+msgctxt "ইমেইল হোস্টিং পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Email Hosting Page Customize"
+msgstr ""
+
+#: inc/widgets.php:267
+msgctxt "ইমেইল হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন সেন্টার ইমেজ"
+msgid "Email hosting page Why Choose section Center Image"
+msgstr ""
+
+#: inc/widgets.php:247
+msgctxt "ইমেইল হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-১"
+msgid "Email hosting page Why Choose section Content-1"
+msgstr ""
+
+#: inc/widgets.php:252
+msgctxt "ইমেইল হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-2"
+msgid "Email hosting page Why Choose section Content-2"
+msgstr ""
+
+#: inc/widgets.php:257
+msgctxt "ইমেইল হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-3"
+msgid "Email hosting page Why Choose section Content-3"
+msgstr ""
+
+#: inc/widgets.php:262
+msgctxt "ইমেইল হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-4"
+msgid "Email hosting page Why Choose section Content-4"
+msgstr ""
+
+#: functions.php:12
+msgctxt "ফ্যান্সি প্যারাগ্রাফ"
+msgid "Fancy Paragraph"
+msgstr ""
+
+#: inc/widgets.php:63
+msgctxt "FAQ সেকশন শর্টকোড"
+msgid "FAQ Section Shortcode"
+msgstr ""
+
+#: inc/menu-register.php:5
+msgctxt "ফুটার মেনু"
+msgid "Footer Menu"
+msgstr ""
+
+#: inc/customize.php:5
+msgctxt "হোমপেজ কাস্টমাইজ করুন"
+msgid "Homepage Customize"
+msgstr ""
+
+#: inc/menu-register.php:6
+msgctxt "হোস্টিং মেনু"
+msgid "Hosting Menu"
+msgstr ""
+
+#. URI of the theme
+msgid "http://localhost/site2/"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://www.rakibweb.top"
+msgstr ""
+
+#: inc/widgets.php:50
+msgctxt ""
+"আপনি যদি আপনার রেসপন্সিভ ন্যাভিগেশন মেনু সোশ্যাল আইকন পরিবর্তন এবং আপডেট "
+"করতে আগ্রহী হন"
+msgid ""
+"If you interested to change and update your Responsive Navigation Menu "
+"social icons"
+msgstr ""
+
+#: inc/widgets.php:17
+msgctxt "আপনি যদি টপ ফুটার রো-১ পরিবর্তন এবং আপডেট করতে আগ্রহী হন"
+msgid "If you interested to change and update your Top Footer Row-1"
+msgstr ""
+
+#: inc/widgets.php:25
+msgctxt "আপনি যদি টপ ফুটার রো-2 পরিবর্তন এবং আপডেট করতে আগ্রহী হন"
+msgid "If you interested to change and update your Top Footer Row-2"
+msgstr ""
+
+#: inc/widgets.php:33
+msgctxt "আপনি যদি টপ ফুটার রো-3 পরিবর্তন এবং আপডেট করতে আগ্রহী হন"
+msgid "If you interested to change and update your Top Footer Row-3"
+msgstr ""
+
+#: inc/widgets.php:41
+msgctxt "আপনি যদি টপ ফুটার রো-4 পরিবর্তন এবং আপডেট করতে আগ্রহী হন"
+msgid "If you interested to change and update your Top Footer Row-4"
+msgstr ""
+
+#: inc/widgets.php:139 inc/widgets.php:145 inc/widgets.php:151
+#: inc/widgets.php:157
+msgctxt ""
+"আপনি যদি 'কেন বেছে নেবেন' পরিকল্পনা কনটেন্ট পরিবর্তন এবং আপডেট করতে আগ্রহী হন"
+msgid "If you interested to change and update your why choose plan content"
+msgstr ""
+
+#: inc/widgets.php:163
+msgctxt ""
+"আপনি যদি 'কেন বেছে নেবেন' পরিকল্পনা ইমেজ পরিবর্তন এবং আপডেট করতে আগ্রহী হন"
+msgid "If you interested to change and update your why choose plan image"
+msgstr ""
+
+#: inc/customize.php:278
+msgctxt "লোগো এবং ইমেজ কাস্টমাইজ করুন"
+msgid "Logo and image Customize"
+msgstr ""
+
+#: inc/menu-register.php:4
+msgctxt "মেইন মেনু"
+msgid "Main Menu"
+msgstr ""
+
+#: front-page.php:9 front-page.php:130 front-page.php:179 front-page.php:229
+msgctxt "পেজেস"
+msgid "Pages:"
+msgstr ""
+
+#. Name of the template
+#: page-premium-hosting.php:2
+msgctxt "প্রিমিয়াম হোস্টিং"
+msgid "Premium Hosting"
+msgstr ""
+
+#: inc/widgets.php:111
+msgctxt "প্রিমিয়াম হোস্টিং ক্লাউডলিনাক্স সেকশন রো-১"
+msgid "Premium Hosting CloudLinux Section Row-1"
+msgstr ""
+
+#: inc/widgets.php:116
+msgctxt "প্রিমিয়াম হোস্টিং ক্লাউডলিনাক্স সেকশন রো-2"
+msgid "Premium Hosting CloudLinux Section Row-2"
+msgstr ""
+
+#: inc/widgets.php:121
+msgctxt "প্রিমিয়াম হোস্টিং ক্লাউডলিনাক্স সেকশন রো-3"
+msgid "Premium Hosting CloudLinux Section Row-3"
+msgstr ""
+
+#: inc/widgets.php:126
+msgctxt "প্রিমিয়াম হোস্টিং ক্লাউডলিনাক্স সেকশন রো-4"
+msgid "Premium Hosting CloudLinux Section Row-4"
+msgstr ""
+
+#: inc/widgets.php:131
+msgctxt "প্রিমিয়াম হোস্টিং ক্লাউডলিনাক্স সেকশন রো-5"
+msgid "Premium Hosting CloudLinux Section Row-5"
+msgstr ""
+
+#: inc/customize.php:603
+msgctxt "প্রিমিয়াম হোস্টিং পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Premium Hosting page Customize"
+msgstr ""
+
+#: inc/widgets.php:188
+msgctxt "প্রিমিয়াম হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন সেন্টার ইমেজ"
+msgid "Premium hosting page Why Choose section Center Image"
+msgstr ""
+
+#: inc/widgets.php:168
+msgctxt "প্রিমিয়াম হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-১"
+msgid "Premium hosting page Why Choose section Content-1"
+msgstr ""
+
+#: inc/widgets.php:173
+msgctxt "প্রিমিয়াম হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-2"
+msgid "Premium hosting page Why Choose section Content-2"
+msgstr ""
+
+#: inc/widgets.php:178
+msgctxt "প্রিমিয়াম হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-3"
+msgid "Premium hosting page Why Choose section Content-3"
+msgstr ""
+
+#: inc/widgets.php:183
+msgctxt "প্রিমিয়াম হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-4"
+msgid "Premium hosting page Why Choose section Content-4"
+msgstr ""
+
+#: inc/widgets.php:100
+msgctxt "রিসেলার হোস্টিং ক্লাউডলিনাক্স রো-৪"
+msgid "Reseller Hosting Cloudlinux Row-4"
+msgstr ""
+
+#: inc/widgets.php:95
+msgctxt "রিসেলার হোস্টিং ক্লাউডলিনাক্স রো-3"
+msgid "Reseller Hosting Cloudlinux Section Row-3"
+msgstr ""
+
+#: inc/widgets.php:105
+msgctxt "রিসেলার হোস্টিং ক্লাউডলিনাক্স রো-5"
+msgid "Reseller Hosting Cloudlinux Section Row-5"
+msgstr ""
+
+#: inc/customize.php:659
+msgctxt "রিসেলার হোস্টিং পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "Reseller Hosting page Customize"
+msgstr ""
+
+#: inc/widgets.php:214
+msgctxt "রিসেলার হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন সেন্টার ইমেজ"
+msgid "Reseller hosting page Why Choose section Center Image"
+msgstr ""
+
+#: inc/widgets.php:194
+msgctxt "রিসেলার হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-১"
+msgid "Reseller hosting page Why Choose section Content-1"
+msgstr ""
+
+#: inc/widgets.php:199
+msgctxt "রিসেলার হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-2"
+msgid "Reseller hosting page Why Choose section Content-2"
+msgstr ""
+
+#: inc/widgets.php:204
+msgctxt "রিসেলার হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-3"
+msgid "Reseller hosting page Why Choose section Content-3"
+msgstr ""
+
+#: inc/widgets.php:209
+msgctxt "রিসেলার হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-4"
+msgid "Reseller hosting page Why Choose section Content-4"
+msgstr ""
+
+#: inc/widgets.php:48
+msgctxt "রেসপন্সিভ ন্যাভিগেশন মেনু সোশ্যাল আইকন কাস্টমাইজ করুন"
+msgid "Responsive Navigation Menu social icons Customize"
+msgstr ""
+
+#. Name of the template
+#: page-reseller-hosting.php:2
+msgctxt "রেসপন্সিভ ন্যাভিগেশন মেনু সোশ্যাল আইকন কাস্টমাইজ করুন"
+msgid "Resseller Hosting"
+msgstr ""
+
+#: inc/widgets.php:57
+msgctxt "ডোমেন স্লাইডার শর্টকোড"
+msgid "Shortcode Domain Slider"
+msgstr ""
+
+#. Name of the theme
+msgctxt "টেকনোলজি থিম"
+msgid "TechnologyTheme"
+msgstr ""
+
+#: inc/customize.php:1300
+msgctxt "থিম কালার কাস্টমাইজেশন"
+msgid "Theme Colors Customization"
+msgstr ""
+
+#: inc/widgets.php:6
+msgctxt "টপ হেডার আইকন কাস্টমাইজ করুন"
+msgid "Top Header icons Customize"
+msgstr ""
+
+#: inc/widgets.php:240
+msgctxt "VPS হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন সেন্টার ইমেজ"
+msgid "VPS hosting page Why Choose section Center Image"
+msgstr ""
+
+#: inc/widgets.php:220
+msgctxt "VPS হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-১"
+msgid "VPS hosting page Why Choose section Content-1"
+msgstr ""
+
+#: inc/widgets.php:225
+msgctxt "VPS হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-2"
+msgid "VPS hosting page Why Choose section Content-2"
+msgstr ""
+
+#: inc/widgets.php:230
+msgctxt "VPS হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-3"
+msgid "VPS hosting page Why Choose section Content-3"
+msgstr ""
+
+#: inc/widgets.php:235
+msgctxt "VPS হোস্টিং পৃষ্ঠা 'কেন বেছে নেবেন' সেকশন কনটেন্ট-4"
+msgid "VPS hosting page Why Choose section Content-4"
+msgstr ""
+
+#: inc/customize.php:764
+msgctxt "VPS পৃষ্ঠা কাস্টমাইজ করুন"
+msgid "VPS Page Customize"
+msgstr ""
+
+#. Name of the template
+#: page-vps-server.php:2
+msgctxt "VPS সার্ভার"
+msgid "VPS Server"
+msgstr ""
+
+#: inc/widgets.php:8
+msgctxt "আপনি আপনার আইকন এবং আইকনের টেক্সট পরিবর্তন এবং আপডেট করতে পারেন"
+msgid "You can change and update your icons and icons text"
+msgstr ""
